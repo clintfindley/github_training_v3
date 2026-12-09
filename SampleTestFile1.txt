@@ -3,3 +3,4 @@ When in the course of human events you need text to exist in a file.
 This is more sample text to test the revert
 
 This is a sample Comparison change for the lecture
+This is Stash lecture change for file #1. Different but the same

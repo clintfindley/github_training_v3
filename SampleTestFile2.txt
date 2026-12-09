@@ -1,1 +1,2 @@
 This is a sample Comparison change for the lecture. Changes made to sample test file #2.
+This is Stash lecture change for file #2
